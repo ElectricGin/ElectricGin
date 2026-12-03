@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="511" height="170" viewBox="0 0 511 170" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
-<rect width="511" height="170" rx="8" fill="#0d1117" stroke="#30363d"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="511" height="144" viewBox="0 0 511 144" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+<rect width="511" height="144" rx="8" fill="#0d1117" stroke="#30363d"/>
 <rect width="511" height="28" rx="8" fill="#161b22"/>
 <rect y="14" width="511" height="14" fill="#161b22"/>
 <circle cx="16" cy="14" r="3.5" fill="#484f58"/>
@@ -9,6 +9,5 @@
 <style>.line{opacity:0;transform:translateX(-8px);animation:fadein .4s ease-out forwards;}@keyframes fadein{to{opacity:1;transform:translateX(0);}}</style>
 <text x="22" y="46" class="line" style="animation-delay:0.00s" font-size="14"><tspan fill="#39d353" font-weight="bold">Now</tspan><tspan fill="#c9d1d9">: SAT prep, robotics + CS projects</tspan></text>
 <text x="22" y="72" class="line" style="animation-delay:0.15s" font-size="14"><tspan fill="#39d353" font-weight="bold">Stack</tspan><tspan fill="#c9d1d9">: Python, JavaScript, Git, Obsidian + Claude Code</tspan></text>
-<text x="22" y="98" class="line" style="animation-delay:0.30s" font-size="14"><tspan fill="#39d353" font-weight="bold">Highlights</tspan><tspan fill="#c9d1d9">: Quant backtester, self-hosted MC server,</tspan></text>
-<text x="78" y="124" class="line" style="animation-delay:0.45s" font-size="14" fill="#c9d1d9">email digest agent, PAROL6 robot arm</text>
+<text x="22" y="98" class="line" style="animation-delay:0.30s" font-size="14"><tspan fill="#39d353" font-weight="bold">Highlights</tspan><tspan fill="#c9d1d9">: Self-hosted MC server, email digest agent</tspan></text>
 </svg>

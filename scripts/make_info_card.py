@@ -14,8 +14,7 @@ TITLE = "ElectricGin@github"
 ROWS = [
     ("Now", "SAT prep, robotics + CS projects"),
     ("Stack", "Python, JavaScript, Git, Obsidian + Claude Code"),
-    ("Highlights", "Quant backtester, self-hosted MC server,"),
-    ("", "email digest agent, PAROL6 robot arm"),
+    ("Highlights", "Self-hosted MC server, email digest agent"),
 ]
 
 FONT_SIZE = 14
